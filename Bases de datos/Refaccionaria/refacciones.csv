@@ -1,0 +1,4 @@
+"id_refaccion","nombre","marca","precio","existencia"
+1,"Filtro de aceite","Mann",150.00,25
+2,"Bujia","NGK",80.00,40
+3,"Pastillas de freno","Bosch",450.00,15
